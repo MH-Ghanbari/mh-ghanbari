@@ -25,8 +25,11 @@ I enjoy turning research ideas into working systems, experimenting with differen
 
 ## Selected projects
 
+Research repositories below are work in progress; see each repository for evaluation scope and limitations.
+
 | Project | Focus |
 | --- | --- |
+| [GNN + LLM for PDF classification](https://github.com/MH-Ghanbari/GNN-LLM-PDF-Malware) | Defensive document analysis, graph neural networks and evidence-grounded explanations (review candidate) |
 | [LiDAR Wind Preview](https://github.com/MH-Ghanbari/LiDAR-Wind-Preview) | Physics-informed signal processing and rotor-effective wind speed estimation |
 | [Democracy 4 PPO Agent](https://github.com/MH-Ghanbari/Democarcy4_ppo) | Reinforcement learning, game automation and computer vision |
 | [Academic Outreach Studio](https://github.com/MH-Ghanbari/academic-outreach-studio) | Local-first AI-assisted academic outreach and workflow management |
@@ -34,7 +37,12 @@ I enjoy turning research ideas into working systems, experimenting with differen
 
 ## GitHub activity
 
+[![Followers](https://img.shields.io/github/followers/MH-Ghanbari?style=flat-square&logo=github&label=Followers)](https://github.com/MH-Ghanbari?tab=followers)
+[![Public merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AMH-Ghanbari%2Bis%253Apr%2Bis%253Amerged%2Bis%253Apublic&query=%24.total_count&label=Public%20merged%20PRs&color=8250df&style=flat-square)](https://github.com/search?q=author%3AMH-Ghanbari+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
+
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMH-Ghanbari&query=%24.public_repos&label=Public%20repositories&color=2F80ED&style=flat-square&logo=github)](https://github.com/MH-Ghanbari?tab=repositories)
 [![Contributions](https://img.shields.io/badge/View-Contribution%20activity-2EA44F?style=flat-square&logo=github)](https://github.com/MH-Ghanbari#contribution-activity)
 
-I'm interested in research collaborations and opportunities to work on practical problems in AI and machine learning.
+## Collaboration
+
+I'm interested in research collaborations and practical open-source contributions in machine learning, computer vision and reinforcement learning. I value reproducible experiments, transparent limitations and well-documented implementations.
