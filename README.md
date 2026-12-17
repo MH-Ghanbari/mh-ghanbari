@@ -1,18 +1,17 @@
-# Hi, I'm Mohammad Hossein Ghanbari 👋
+# Mohammad Hossein Ghanbari
 
-I'm a computer engineering graduate and M.Sc. Computer Science student at Kiel University, Germany. I'm interested in machine learning, computer vision, and training intelligent agents.
+<p align="center">
+  <img src="assets/banner.svg" alt="Mohammad Hossein Ghanbari — MSc Computer Science, Kiel University" width="100%">
+</p>
 
-I enjoy turning research ideas into working systems, experimenting with different approaches, and understanding why they work.
+I'm a computer engineering graduate and M.Sc. Computer Science student at Kiel University, Germany. I enjoy turning research ideas into working systems, experimenting with different approaches, and understanding why they work.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mh-ghanbari/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MH-Ghanbari)
 
 ## Research interests
 
-- Machine learning and deep learning
-- Reinforcement learning and intelligent agents
-- Computer vision and document understanding
-- Large language models and applied AI
+![Four research areas: machine learning, intelligent agents, computer vision and large language models](assets/research-map.svg)
 
 ## Tools & technologies
 
@@ -23,14 +22,22 @@ I enjoy turning research ideas into working systems, experimenting with differen
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## Selected projects
+## Featured research
 
-Research repositories below are work in progress; see each repository for evaluation scope and limitations.
+Research repositories are work in progress. Each repository documents its evaluation scope and limitations.
+
+[![Evidence-grounded PDF classification: static graphs, GNN and RF, attribution and LLM explanation](assets/pdf-research.svg)](https://github.com/MH-Ghanbari/GNN-LLM-PDF-Malware)
+
+**[GNN + LLM for PDF classification](https://github.com/MH-Ghanbari/GNN-LLM-PDF-Malware)** — defensive document analysis, graph neural networks and evidence-grounded explanations (review candidate).
+
+[![LiDAR wind preview: measurements, causal processing and REWS estimation](assets/wind-preview.svg)](https://github.com/MH-Ghanbari/LiDAR-Wind-Preview)
+
+**[LiDAR Wind Preview](https://github.com/MH-Ghanbari/LiDAR-Wind-Preview)** — physics-informed signal processing and rotor-effective wind speed estimation.
+
+### Other selected projects
 
 | Project | Focus |
 | --- | --- |
-| [GNN + LLM for PDF classification](https://github.com/MH-Ghanbari/GNN-LLM-PDF-Malware) | Defensive document analysis, graph neural networks and evidence-grounded explanations (review candidate) |
-| [LiDAR Wind Preview](https://github.com/MH-Ghanbari/LiDAR-Wind-Preview) | Physics-informed signal processing and rotor-effective wind speed estimation |
 | [Democracy 4 PPO Agent](https://github.com/MH-Ghanbari/Democarcy4_ppo) | Reinforcement learning, game automation and computer vision |
 | [Academic Outreach Studio](https://github.com/MH-Ghanbari/academic-outreach-studio) | Local-first AI-assisted academic outreach and workflow management |
 | [Messenger](https://github.com/MH-Ghanbari/Messenger_grp_1) | University software engineering project using C++ and Qt |
