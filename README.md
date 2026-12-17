@@ -1,5 +1,3 @@
-# Mohammad Hossein Ghanbari
-
 <p align="center">
   <img src="assets/banner.svg" alt="Mohammad Hossein Ghanbari — MSc Computer Science, Kiel University" width="100%">
 </p>
